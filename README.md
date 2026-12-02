@@ -1,53 +1,97 @@
 <div align="center">
 
-<img src="assets/arcade-cabinet.svg" width="460" alt="Keertana arcade cabinet" />
+# Keertana
 
-<sub>Insert coin to continue. Everything on this page is drawn in this repo, with no outside services.</sub>
+### Software Engineer (in the making) · Python · Backend · Full-Stack
 
-<br/><br/>
-
-<img src="assets/player-card.svg" width="100%" alt="Player 1: Keertana Bhaskar" />
-
-<br/><br/>
-
-<img src="assets/skill-stack.svg" width="100%" alt="Skill stack" />
-
-<br/><br/>
-
-<img src="assets/projects.svg" width="100%" alt="Projects list" />
-
-</div>
-
-<p align="center">
-  <a href="https://github.com/keertanbhaskar/SightLight-AI-Extension">SightLite</a> ·
-  <a href="https://github.com/keertanbhaskar/HireMirror">HireMirror</a> ·
-  <a href="https://github.com/keertanbhaskar/DedupVault-Incremental-Backup-and-Restore-Tool">DedupVault</a> ·
-  <a href="https://github.com/keertanbhaskar/-Smart-Traffic-Violation-Pattern-Detector">Traffic Detector</a>
-</p>
-
-<div align="center">
+*I build practical software that runs, scales a little, and is readable by the next person.*
 
 <br/>
 
-<img src="assets/level-map.svg" width="100%" alt="Level map: last 26 weeks of contributions" />
+![Status](https://img.shields.io/badge/Open%20to-SDE%20%2F%20Backend%20Internships-2ea44f?style=for-the-badge)
+![Grad](https://img.shields.io/badge/Graduating-2027-0969da?style=for-the-badge)
+![Location](https://img.shields.io/badge/Karnataka-India-orange?style=for-the-badge)
+
+[![Email](https://img.shields.io/badge/Email-keertanbhaskar@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:keertanbhaskar@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-keertana--bhaskar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keertana-bhaskar/)
+[![Mastodon](https://img.shields.io/badge/Mastodon-@Keertana-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@Keertana)
 
 </div>
 
 ---
 
-## 💫 About
+## 👋 About me
 
-I'm a Computer Science and Engineering student (graduating 2027) who likes building software that solves practical problems. I interned as a **Python Developer at Infosys**, and I work across backend services and full-stack applications with **Python, JavaScript/TypeScript, React, Node.js and REST APIs**.
+I'm a final-year **Computer Science & Engineering** student at **Alva's Institute of Engineering and Technology** (B.E., 2023–2027, CGPA **8.42/10**). I enjoy turning real problems into working software, from on-device AI tooling to backup systems and data analysis.
 
-I'm looking for an **SDE or backend internship** where I can ship to real users, learn from code review, and keep growing as an engineer.
+I interned as a **Python Developer at Infosys** and work across backend services and full-stack apps. I'm now looking for an **SDE or backend internship** where I can ship to real users, learn from code review, and keep growing.
 
-## 🛠️ What I'm working on
+## 🎯 Quick facts
 
-- **SightLite**: a lightweight browser agent (my capstone)
-- Moving more backend work toward **FastAPI**
-- Practising **data structures and algorithms** regularly
-- Learning to containerise and deploy with **Docker**
+| | |
+|---|---|
+| **Focus** | Backend development, REST APIs, applied AI tooling |
+| **Experience** | Python Developer Intern, Infosys (Nov 2025 – Jan 2026) |
+| **Capstone** | **SightLite**: on-device visual perception for lightweight browser agents |
+| **Learning now** | FastAPI · Docker · Data Structures & Algorithms |
+| **Looking for** | SDE / Backend internship (Bengaluru, hybrid or remote) |
 
-## 📫 Contact
+---
 
-[Email](mailto:keertanbhaskar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/keertana-bhaskar/) · [Mastodon](https://mastodon.social/@Keertana)
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 👁️ **[SightLite](https://github.com/keertanbhaskar/SightLight-AI-Extension)** *(capstone)* | On-device visual perception that helps lightweight browser agents understand pages without heavy cloud models | Python, Browser Extension, Computer Vision |
+| 🪞 **[HireMirror](https://github.com/keertanbhaskar/HireMirror)** | Shows candidates how their profile reads from a recruiter's point of view | Python, NLP |
+| 🗄️ **[DedupVault](https://github.com/keertanbhaskar/DedupVault-Incremental-Backup-and-Restore-Tool)** | Incremental backup and restore tool that avoids storing duplicate data | Python, Systems |
+| 🚦 **[Traffic Violation Pattern Detector](https://github.com/keertanbhaskar/-Smart-Traffic-Violation-Pattern-Detector)** | Finds recurring patterns, hotspots and trends in violation data | Python, Data Analysis |
+
+**More:** StudyAI · PrintFlow · PayFlow · LimitGuard · LockTree
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Backend & Frontend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+## 💼 Experience
+
+**Python Developer Intern · Infosys** *(virtual, Nov 2025 – Jan 2026)*
+- Built and tested Python backend functionality as part of Infosys's internship programme.
+
+---
+
+## 🌱 Currently
+
+- 👁️ Finishing **SightLite**, my capstone
+- ⚙️ Moving more backend work to **FastAPI**
+- 🧮 Practising **DSA** regularly
+- 🐳 Learning to containerise and deploy with **Docker**
+
+---
+
+## 📫 Let's talk
+
+If you're hiring interns or building something interesting, I'd love to connect.
+
+**[keertanbhaskar@gmail.com](mailto:keertanbhaskar@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/keertana-bhaskar/)** · **[Mastodon](https://mastodon.social/@Keertana)**
